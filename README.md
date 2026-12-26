@@ -1,25 +1,23 @@
-# Huddle Landing Page – Tailwind CSS Practice
+# Huddle Landing Page
 
-This project is a landing page I built to practice and improve my **Tailwind CSS** skills. It is based on a challenge from [Frontend Mentor](https://www.frontendmentor.io/challenges/huddle-landing-page-with-curved-sections-5ca5ecd01e82137ec91a50f2), which features a beautiful design with curved sections.
+A responsive landing page built with HTML and Tailwind CSS from a [Frontend Mentor](https://www.frontendmentor.io) design. I built it to practise turning a design into a page that works on phones and desktops.
 
-## 🔧 Features
+## What it covers
 
-- Built using **Tailwind CSS**
-- **95% responsive** across various screen sizes
-- Clean and simple layout for learning and collaboration
-- Based on a real-world design challenge
+- Separate mobile and desktop hero backgrounds
+- Feature blocks that alternate sides on desktop and stack on mobile
+- A call-to-action card that overlaps the footer
+- Hover states on the buttons
 
-## 🚧 Still a Work in Progress
+## Run it
 
-Although the page is mostly responsive, a few tweaks and enhancements are still needed. I'm continuing to work on it to refine the responsiveness and improve the overall design.
+Open `index.html` in a browser. To change styles, rebuild the CSS:
 
-## 🤝 Let's Collaborate
+```bash
+npm install
+npx @tailwindcss/cli -i ./input.css -o ./output.css --watch
+```
 
-I'm open to feedback and collaboration on this project! If you're interested in contributing or want to build something together, feel free to reach out.
+## Credits
 
-## 🔗 Challenge Link
-
-You can view the challenge on [Frontend Mentor](https://www.frontendmentor.io/challenges/huddle-landing-page-with-curved-sections-5ca5ecd01e82137ec91a50f2)
-
----
-
+Design by Frontend Mentor. Code by [Okegbemi Joshua](https://github.com/developedbyjay).
